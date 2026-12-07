@@ -1,0 +1,11 @@
+{
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.10"
+	},
+	"exports": {
+		"./biome": "./biome.jsonc"
+	},
+	"name": "@designsbysm/shared-config",
+	"type": "module",
+	"version": "1.0.0"
+}
